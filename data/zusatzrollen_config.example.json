@@ -1,0 +1,43 @@
+{
+  "roles": [
+    {
+      "name": "Fraktionsverwaltung",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Entbannungs Management",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Rückerstattungs Management",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Entwickler",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Fahrzeugentwicklung",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Modellierung",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Community Management",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    {
+      "name": "Guide",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Social Media Management",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Analyst",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    }
+  ]
+}

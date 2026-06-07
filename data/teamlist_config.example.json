@@ -1,0 +1,48 @@
+{
+  "ranks": [
+    {
+      "name": "Projektinhaber",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Projektleitung",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Stv. Projektleitung",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Super Administration",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Administration",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Head-Moderation",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Moderation",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Test-Moderation",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Sr. Support",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Support",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    },
+    {
+      "name": "Test-Support",
+      "role_id": "DURCH_ECHTE_IDS_ERSETZEN"
+    }
+  ]
+}
